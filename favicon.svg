@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="vfsGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#6366f1;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#8b5cf6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#22d3ee;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="vfsBgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#070b14;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0f172a;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <!-- Background rounded rect -->
+  <rect x="64" y="64" width="896" height="896" rx="120" fill="url(#vfsBgGradient)" />
+  <!-- VFS Tech wordmark -->
+  <text x="512" y="480" font-family="Space Grotesk, Sora, sans-serif" font-weight="700" font-size="160" fill="white" text-anchor="middle" dominant-baseline="central" letter-spacing="0.02em">VFS</text>
+  <text x="512" y="580" font-family="Space Grotesk, Sora, sans-serif" font-weight="400" font-size="96" fill="url(#vfsGradient)" text-anchor="middle" dominant-baseline="central" letter-spacing="0.1em">TECH</text>
+  <!-- Accent line -->
+  <rect x="312" y="650" width="400" height="6" fill="url(#vfsGradient)" rx="3" />
+  <!-- Tagline -->
+  <text x="512" y="720" font-family="Inter, sans-serif" font-weight="400" font-size="40" fill="#94a3b8" text-anchor="middle" dominant-baseline="central" letter-spacing="0.05em">LEARNING ENGINE</text>
+</svg>
