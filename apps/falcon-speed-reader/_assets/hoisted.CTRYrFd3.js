@@ -1,0 +1,1 @@
+import"./hoisted.C0GJCSQ6.js";document.addEventListener("DOMContentLoaded",()=>{const e="falcon-speed-reader-v1";if(new URLSearchParams(window.location.search).get("paid")==="1")try{const t=JSON.parse(localStorage.getItem(e))||{};t.premium=!0,localStorage.setItem(e,JSON.stringify(t)),console.log("✅ Falcon Premium activated")}catch{}});

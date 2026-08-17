@@ -1,0 +1,1 @@
+"serviceWorker"in navigator&&window.addEventListener("load",()=>{navigator.serviceWorker.register("/apps/falcon-speed-reader/sw.js").then(()=>console.log("✅ Falcon SW registered")).catch(e=>console.log("❌ Falcon SW error",e))});

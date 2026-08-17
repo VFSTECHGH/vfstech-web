@@ -1,0 +1,37 @@
+{
+  "name": "Falcon Speed Reader — Read Faster",
+  "short_name": "Falcon Reader",
+  "description": "Entrena lectura rápida con RSVP, chunking, paced reading y Z-pattern. Mide tu velocidad y mejora tu comprensión.",
+  "start_url": "/apps/falcon-speed-reader/",
+  "display": "standalone",
+  "background_color": "#020617",
+  "theme_color": "#f59e0b",
+  "orientation": "portrait",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "/apps/falcon-speed-reader/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/apps/falcon-speed-reader/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Train now",
+      "url": "/apps/falcon-speed-reader/train/",
+      "icons": [{ "src": "/apps/falcon-speed-reader/icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Speed test",
+      "url": "/apps/falcon-speed-reader/test/",
+      "icons": [{ "src": "/apps/falcon-speed-reader/icons/icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}
