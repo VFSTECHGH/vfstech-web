@@ -1,0 +1,41 @@
+{
+  "name": "500 Flashcards — Suite educativa VFS Tech (demo)",
+  "short_name": "500 Flashcards",
+  "description": "Demo web de 500 flashcards de inglés con repetición espaciada (SRS), imágenes y audio.",
+  "start_url": "/piloto/500-flashcards/",
+  "scope": "/piloto/500-flashcards/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1d4ed8",
+  "orientation": "portrait",
+  "lang": "es",
+  "icons": [
+    {
+      "src": "/piloto/500-flashcards/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/piloto/500-flashcards/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": [
+    "education"
+  ],
+  "shortcuts": [
+    {
+      "name": "Estudiar",
+      "url": "/piloto/500-flashcards/",
+      "icons": [
+        {
+          "src": "/piloto/500-flashcards/icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "name": "Phrasal Verbs 1000 — Suite educativa VFS Tech (demo)",
+  "short_name": "Phrasal 1000",
+  "description": "Demo web de 1000 phrasal verbs con repetición espaciada (SRS), imágenes y audio.",
+  "start_url": "/piloto/phrasal-1000/",
+  "scope": "/piloto/phrasal-1000/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1d4ed8",
+  "orientation": "portrait",
+  "lang": "es",
+  "icons": [
+    {
+      "src": "/piloto/phrasal-1000/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/piloto/phrasal-1000/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": [
+    "education"
+  ],
+  "shortcuts": [
+    {
+      "name": "Estudiar",
+      "url": "/piloto/phrasal-1000/",
+      "icons": [
+        {
+          "src": "/piloto/phrasal-1000/icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    }
+  ]
+}
